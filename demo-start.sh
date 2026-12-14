@@ -1,5 +1,6 @@
 #!/bin/bash
 set -eu
+export PASSWORD="${PASSWORD:-${Password:-}}"
 : "${HOST:?Database host required}" "${USER:?Database user required}" "${PASSWORD:?Database password required}" "${DB_NAME:?Database name required}" "${ODOO_MASTER_PASSWORD:?Master password required}"
 CONFIG=$(mktemp)
 chmod 600 "$CONFIG"
